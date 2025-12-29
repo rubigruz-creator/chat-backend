@@ -3,7 +3,7 @@ const { createServer } = require('http');
 const { Server } = require('socket.io');
 const db = require('./utils/db');
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8080;
 const httpServer = createServer(app);
 const io = new Server(httpServer, {
   cors: {
@@ -113,7 +113,7 @@ httpServer.listen(PORT, () => {
   console.log(`
 ╔════════════════════════════════════╗
 ║   Chat Backend запущен успешно!    ║
-║   Адрес: http://localhost:3000      ║
+║   Адрес: http://0.0.0.0:8080      ║
 ╚════════════════════════════════════╝
   `);
 });
